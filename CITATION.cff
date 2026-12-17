@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the manuscript when using this software or its derived data."
 type: software
-title: "June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles"
+title: "seasonal-surge, code and data for June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles"
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/Henry-Hanyue-Shen/seasonal-surge"
@@ -10,8 +10,8 @@ authors:
     given-names: Henry H.
   - family-names: Chen
     given-names: Ningzi
-date-released: 2026-12-15
-# doi: "TODO: insert the archived release DOI"
+date-released: 2026-12-17
+# The Zenodo DOI of this release is added after archiving.
 preferred-citation:
   type: article
   title: "June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles"
@@ -21,4 +21,4 @@ preferred-citation:
     - family-names: Chen
       given-names: Ningzi
   journal: "Weather and Forecasting"
-  # doi: "TODO: insert the paper DOI when assigned"
+  # The paper DOI is added after publication.
