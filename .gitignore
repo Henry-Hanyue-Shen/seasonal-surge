@@ -1,0 +1,10 @@
+/target/
+/data/raw/*
+!/data/raw/live/
+!/data/raw/live/**
+!/data/processed/
+!/data/processed/**
+/results/
+/tmp/
+*.log
+/docs/PAPER_CHANGES.md

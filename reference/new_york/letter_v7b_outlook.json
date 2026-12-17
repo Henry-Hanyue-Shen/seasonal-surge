@@ -1,0 +1,76 @@
+{
+ "all": {
+  "top5_loo_dev_gain": [
+   [
+    "msl_sewells_point",
+    23.996202563700237
+   ],
+   [
+    "msl_charleston",
+    21.05084978251965
+   ],
+   [
+    "msl_atlantic_city",
+    15.091847263708729
+   ],
+   [
+    "msl_kings_point",
+    13.80449278347325
+   ],
+   [
+    "msl_sandy_hook",
+    13.445434359880721
+   ]
+  ],
+  "chosen": "msl_sewells_point",
+  "outlook": {
+   "pred_mean": 15.57875,
+   "pred_median": 15.0,
+   "pi80": [
+    9.0,
+    23.0
+   ],
+   "trend_only_mean": 10.468440242077182,
+   "p_above_trend_mean": 0.810575,
+   "n": 41
+  },
+  "june2026_value_sd": 1.6892493096486245
+ },
+ "coastal": {
+  "top5_loo_dev_gain": [
+   [
+    "msl_sewells_point",
+    23.996202563700237
+   ],
+   [
+    "msl_charleston",
+    21.05084978251965
+   ],
+   [
+    "msl_atlantic_city",
+    15.091847263708729
+   ],
+   [
+    "msl_kings_point",
+    13.80449278347325
+   ],
+   [
+    "msl_sandy_hook",
+    13.445434359880721
+   ]
+  ],
+  "chosen": "msl_sewells_point",
+  "outlook": {
+   "pred_mean": 15.6238,
+   "pred_median": 15.0,
+   "pi80": [
+    9.0,
+    23.0
+   ],
+   "trend_only_mean": 10.468440242077182,
+   "p_above_trend_mean": 0.8123,
+   "n": 41
+  },
+  "june2026_value_sd": 1.6892493096486245
+ }
+}

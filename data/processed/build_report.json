@@ -1,0 +1,218 @@
+{
+  "atlantic_city": {
+    "days": 17501,
+    "hours": 413283,
+    "last_day": "2026-11-30"
+  },
+  "boston": {
+    "days": 17501,
+    "hours": 419210,
+    "last_day": "2026-11-30"
+  },
+  "ersst": {
+    "analysis_snapshot": "ersst_june.csv",
+    "baseline_months": 360,
+    "june_values": 47,
+    "raw_source": "data/raw/live/ersst5.nino.mth.91-20.ascii",
+    "standardization": "CPC last ANOM column, pooled 1981–2010 mean and sample SD"
+  },
+  "kings_point": {
+    "days": 10561,
+    "hours": 245978,
+    "last_day": "2026-11-30"
+  },
+  "los_angeles": {
+    "days": 17149,
+    "hours": 411575,
+    "last_day": "2026-12-13",
+    "processed_check": {
+      "days_compared": 17106,
+      "hour_count_mismatches": 0,
+      "maximum_daily_mean_error": 0.0
+    }
+  },
+  "montauk": {
+    "days": 17501,
+    "hours": 401933,
+    "last_day": "2026-11-30"
+  },
+  "new_york": {
+    "days": 17149,
+    "hours": 401359,
+    "last_day": "2026-12-13",
+    "processed_check": {
+      "days_compared": 16682,
+      "hour_count_mismatches": 0,
+      "maximum_daily_mean_error": 0.0
+    }
+  },
+  "predictors": {
+    "ao_cpc": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "columns": 30,
+    "hudson_flow": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 515
+    },
+    "months": 564,
+    "msl_atlantic_city": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 556
+    },
+    "msl_bermuda": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 342
+    },
+    "msl_boston": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 559
+    },
+    "msl_charleston": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "msl_key_west": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 559
+    },
+    "msl_kings_point": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 335
+    },
+    "msl_montauk": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 538
+    },
+    "msl_portland": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "msl_sandy_hook": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 559
+    },
+    "msl_sewells_point": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "nao_cpc": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "natl_giss": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "nino34_giss": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "npi_power": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 549
+    },
+    "nwatl_shelf_giss": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "oni": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 561
+    },
+    "pdo_ncei": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "pna_cpc": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "polar_slp_power": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 549
+    },
+    "qbo_cpc": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 552
+    },
+    "seaice_arctic": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 560
+    },
+    "slp_azores_power": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 549
+    },
+    "slp_iceland_power": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 549
+    },
+    "slp_nybight_power": {
+      "max_absolute_error": 5.684341886080802e-14,
+      "missing_mismatches": 0,
+      "n": 550
+    },
+    "storminess_power": {
+      "max_absolute_error": 1.1435297153639112e-14,
+      "missing_mismatches": 0,
+      "n": 550
+    },
+    "subpolar_giss": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "trop_natl_giss": {
+      "max_absolute_error": 0.0,
+      "missing_mismatches": 0,
+      "n": 562
+    },
+    "wind_ne_power": {
+      "max_absolute_error": 1.3322676295501878e-15,
+      "missing_mismatches": 0,
+      "n": 550
+    }
+  },
+  "sandy_hook": {
+    "days": 17501,
+    "hours": 403109,
+    "last_day": "2026-11-30"
+  },
+  "sewells_point": {
+    "days": 17501,
+    "hours": 420024,
+    "last_day": "2026-11-30"
+  },
+  "the_battery": {
+    "days": 17514,
+    "hours": 410119,
+    "last_day": "2026-12-13"
+  }
+}
