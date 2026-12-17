@@ -11,7 +11,11 @@ authors:
   - family-names: Chen
     given-names: Ningzi
 date-released: 2026-12-17
-# The Zenodo DOI of this release is added after archiving.
+doi: 10.5281/zenodo.25336140
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25336139
+    description: "Concept DOI for all versions"
 preferred-citation:
   type: article
   title: "June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles"
