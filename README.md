@@ -1,6 +1,6 @@
 # Seasonal surge
 
-Seasonal surge reproduces the analysis, tables and figures in *June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles* by Henry H. Shen and Ningzi Chen. It relates the June Niño-3.4 index to October–April surge days at the Battery and high-water days at Los Angeles, evaluates retrospective forecasts, and produces the 2026–27 outlook. The release includes the processed data snapshot used by the paper.
+Seasonal surge reproduces the analysis, tables and figures in *June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles* by Henry H. Shen and Ningzi Chen. It relates the June Niño-3.4 index to October–April surge days at the Battery and high-water days at Los Angeles, evaluates retrospective forecasts, and produces the 2026–27 outlook. The release includes the processed data used by the paper. Version 1.0.0 is archived on Zenodo at [doi:10.5281/zenodo.25336140](https://doi.org/10.5281/zenodo.25336140), and [doi:10.5281/zenodo.25336139](https://doi.org/10.5281/zenodo.25336139) always resolves to the latest version.
 
 ## Quick start
 
