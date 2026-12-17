@@ -1,0 +1,14 @@
+{
+  "manuscript": {
+    "file": "Shen_Seasonal_Surge_WAF.tex",
+    "sha256": "0603b5cc732b57e4b0c0b46edc26ae32e3a6065e68e5215e90023d5260f80fcd",
+    "lines": 347,
+    "numeric_occurrences": 996
+  },
+  "supplement": {
+    "file": "Shen_Seasonal_Surge_WAF_supplement.tex",
+    "sha256": "c39431dae6e4116f2b6a948face1dad6d46ad40b770101818fc7311d9b2eb0e5",
+    "lines": 103,
+    "numeric_occurrences": 520
+  }
+}

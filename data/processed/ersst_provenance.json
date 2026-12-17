@@ -1,0 +1,7 @@
+{
+  "analysis_snapshot": "ersst_june.csv",
+  "baseline_months": 360,
+  "june_values": 47,
+  "raw_source": "data/raw/live/ersst5.nino.mth.91-20.ascii",
+  "standardization": "CPC last ANOM column, pooled 1981–2010 mean and sample SD"
+}

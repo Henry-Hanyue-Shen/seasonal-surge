@@ -1,0 +1,77 @@
+{
+ "new_york": {
+  "median_vs_trend": {
+   "mae": 4.357142857142857,
+   "gain": 0.2798762013683253,
+   "ci": [
+    -0.06576818374192046,
+    0.7077655454141603
+   ],
+   "wins": 15
+  },
+  "june_screen": {
+   "n": 27,
+   "fdr_pass": 11,
+   "confirmed": [
+    "msl_sewells_point",
+    "nino34_giss",
+    "msl_atlantic_city"
+   ],
+   "passed": [
+    "msl_sewells_point",
+    "nino34_giss",
+    "msl_charleston",
+    "msl_atlantic_city",
+    "msl_sandy_hook",
+    "oni",
+    "pna_cpc",
+    "npi_power",
+    "msl_montauk",
+    "msl_boston",
+    "msl_bermuda"
+   ]
+  },
+  "msl_sewells_point": {
+   "n": 28,
+   "skill_vs_trend": 0.4202346699784759,
+   "mae": 3.292287992503655,
+   "gain": 1.344731066007528
+  },
+  "msl_atlantic_city": {
+   "n": 28,
+   "skill_vs_trend": 0.34149315299785543,
+   "mae": 3.5525999373414847,
+   "gain": 1.0844191211696976
+  }
+ },
+ "los_angeles": {
+  "median_vs_trend": {
+   "mae": 4.306451612903226,
+   "gain": 0.749939628124043,
+   "ci": [
+    -0.05554993955981386,
+    1.5809419145438137
+   ],
+   "wins": 18
+  },
+  "june_screen": {
+   "n": 27,
+   "fdr_pass": 9,
+   "confirmed": [
+    "nino34_giss",
+    "oni"
+   ],
+   "passed": [
+    "nino34_giss",
+    "msl_bermuda",
+    "natl_giss",
+    "msl_key_west",
+    "msl_montauk",
+    "msl_sewells_point",
+    "msl_atlantic_city",
+    "msl_charleston",
+    "oni"
+   ]
+  }
+ }
+}
