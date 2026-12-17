@@ -58,13 +58,21 @@ fn main() -> Result<()> {
         Command::Build { source } => {
             seasonal_surge::io::build(&source, &cli.live_inputs, &cli.processed)?;
         }
-        Command::Analyze => seasonal_surge::analysis::run(&cli.processed, &cli.results)?,
-        Command::Tables => seasonal_surge::tables::run(&cli.results)?,
+        Command::Analyze => {
+            seasonal_surge::analysis::run(&cli.processed, &cli.results)?;
+            seasonal_surge::paper_numbers::write_definitions(&cli.results)?;
+        }
+        Command::Tables => {
+            // The tables print declared study constants, so write them before the tables.
+            seasonal_surge::paper_numbers::write_definitions(&cli.results)?;
+            seasonal_surge::tables::run(&cli.results)?;
+        }
         Command::Figures => seasonal_surge::figures::run(&cli.processed, &cli.results)?,
         Command::Verify => verify(&cli)?,
         Command::All { ref source } => {
             seasonal_surge::io::build(source, &cli.live_inputs, &cli.processed)?;
             seasonal_surge::analysis::run(&cli.processed, &cli.results)?;
+            seasonal_surge::paper_numbers::write_definitions(&cli.results)?;
             seasonal_surge::tables::run(&cli.results)?;
             seasonal_surge::figures::run(&cli.processed, &cli.results)?;
             verify(&cli)?;
