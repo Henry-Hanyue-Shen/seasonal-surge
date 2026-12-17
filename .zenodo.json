@@ -1,0 +1,12 @@
+{
+  "title": "seasonal-surge, code and data for June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles",
+  "upload_type": "software",
+  "description": "<p>seasonal-surge is a Rust program that reproduces every number, table and figure of the paper <em>June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles</em> by Henry H. Shen and Ningzi Chen. It counts October–April days of high non-tidal water at the Battery, New York, and at Los Angeles, screens seasonal predictors, fits quasi-Poisson and negative binomial count models, and scores retrospective 15 July forecasts and the 2026–27 outlook. The release bundles the processed data used by the paper and can download and rebuild the inputs from NOAA, NASA, NSIDC and USGS.</p>",
+  "creators": [
+    {"name": "Shen, Henry H.", "affiliation": "Stevens Institute of Technology"},
+    {"name": "Chen, Ningzi", "affiliation": "University of Waterloo"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["storm surge", "high-tide flooding", "El Niño", "ENSO", "seasonal forecasting", "tide gauges", "New York", "Los Angeles", "Rust"]
+}
