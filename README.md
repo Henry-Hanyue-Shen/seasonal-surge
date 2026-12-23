@@ -129,4 +129,4 @@ cargo test --locked
 cargo clippy --locked --all-targets -- -D warnings
 ```
 
-Citation metadata are in [CITATION.cff](CITATION.cff). The code uses the [MIT license](LICENSE); algorithm notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Data-provider terms apply to the bundled data and map geometry.
+Citation metadata are in [CITATION.cff](CITATION.cff). The code uses [the MIT + NO CLAUDE License (MITNC-1.0)](LICENSE); algorithm notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Data-provider terms apply to the bundled data and map geometry.

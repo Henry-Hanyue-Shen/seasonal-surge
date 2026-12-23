@@ -3,7 +3,7 @@ message: "Please cite the manuscript when using this software or its derived dat
 type: software
 title: "seasonal-surge, code and data for June El Niño Conditions Predict Winter Storm Surges in New York and High Water in Los Angeles"
 version: 1.0.0
-license: MIT
+license-url: "https://github.com/Henry-Hanyue-Shen/seasonal-surge/blob/main/LICENSE"
 repository-code: "https://github.com/Henry-Hanyue-Shen/seasonal-surge"
 authors:
   - family-names: Shen
